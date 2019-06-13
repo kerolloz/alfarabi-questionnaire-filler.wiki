@@ -1,4 +1,4 @@
-# Welcome to the alfarabi-questionnaire-filler wiki!
+# This is how to install geckodriver for Linux 
 
 * go to [geckodriver releases](https://github.com/mozilla/geckodriver/releases) ![geckodriver releases screenshot](https://i.imgur.com/bqUOucy.png)
 * download geckodriver for linux 
