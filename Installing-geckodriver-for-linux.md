@@ -1,7 +1,7 @@
 # This is how to install geckodriver for Linux 
 
 * go to [geckodriver releases](https://github.com/mozilla/geckodriver/releases) ![geckodriver releases screenshot](https://i.imgur.com/bqUOucy.png)
-* download geckodriver for linux 
+* download geckodriver for linux  
   you can use the following command
   ```shell
   wget --silent --continue --show-progress https://github.com/mozilla/geckodriver/releases/download/v0.24.0/geckodriver-v0.24.0-linux64.tar.gz
