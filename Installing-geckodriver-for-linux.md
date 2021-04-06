@@ -4,7 +4,7 @@
 * download geckodriver for linux  
   you can use the following command
   ```shell
-  wget --silent --continue --show-progress https://github.com/mozilla/geckodriver/releases/download/v0.24.0/geckodriver-v0.24.0-linux64.tar.gz
+  wget --quiet --continue --show-progress https://github.com/mozilla/geckodriver/releases/download/v0.29.0/geckodriver-v0.29.0-linux64.tar.gz
   ```
 * extract the files 
   ```shell
